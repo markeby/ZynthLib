@@ -71,7 +71,8 @@ void ZYNTH_TIME_C::Begin (uint8_t val, bool state)
     _HeartBeatGPIO = val;
     _HeartBeatOn   = state;
 
-    pinMode      (_HeartBeatGPIO, OUTPUT_OPEN_DRAIN);
+//    pinMode      (_HeartBeatGPIO, OUTPUT_OPEN_DRAIN);
+    pinMode      (_HeartBeatGPIO, OUTPUT);
     digitalWrite (_HeartBeatGPIO, !_HeartBeatOn);      // LED off
     }
 
